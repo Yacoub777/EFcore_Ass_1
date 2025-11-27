@@ -1,0 +1,219 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|c:\\users\\admin\\downloads\\ef core\\ef core\\ef core\\entities\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|solutionrelative:ef core\\entities\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|c:\\users\\admin\\downloads\\ef core\\ef core\\ef core\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|solutionrelative:ef core\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|c:\\users\\admin\\downloads\\ef core\\ef core\\ef core\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|solutionrelative:ef core\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|c:\\users\\admin\\downloads\\ef core\\ef core\\ef core\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|solutionrelative:ef core\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|c:\\users\\admin\\downloads\\ef core\\ef core\\ef core\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|solutionrelative:ef core\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|c:\\users\\admin\\downloads\\ef core\\ef core\\ef core\\migrations\\20250914185215_modelswithoutrelationships.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|solutionrelative:ef core\\migrations\\20250914185215_modelswithoutrelationships.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|c:\\users\\admin\\downloads\\ef core\\ef core\\ef core\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|solutionrelative:ef core\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|c:\\users\\admin\\downloads\\ef core\\ef core\\ef core\\entities\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|solutionrelative:ef core\\entities\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|c:\\users\\admin\\downloads\\ef core\\ef core\\ef core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6525C40-575B-4022-A231-D666A7C60694}|EF Core\\EF Core.csproj|solutionrelative:ef core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "EF Core\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "EF Core\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:52:48.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20250914185215_ModelsWithoutRelationShips.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Migrations\\20250914185215_ModelsWithoutRelationShips.cs",
+              "RelativeDocumentMoniker": "EF Core\\Migrations\\20250914185215_ModelsWithoutRelationShips.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Migrations\\20250914185215_ModelsWithoutRelationShips.cs",
+              "RelativeToolTip": "EF Core\\Migrations\\20250914185215_ModelsWithoutRelationShips.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:52:16.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EF Core\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EF Core\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:38:34.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Instructor.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Entities\\Instructor.cs",
+              "RelativeDocumentMoniker": "EF Core\\Entities\\Instructor.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Entities\\Instructor.cs",
+              "RelativeToolTip": "EF Core\\Entities\\Instructor.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:35:55.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Topic.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Entities\\Topic.cs",
+              "RelativeDocumentMoniker": "EF Core\\Entities\\Topic.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Entities\\Topic.cs",
+              "RelativeToolTip": "EF Core\\Entities\\Topic.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:35:12.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "EF Core\\Entities\\Course.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Entities\\Course.cs",
+              "RelativeToolTip": "EF Core\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:33:05.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "EF Core\\Entities\\Department.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Entities\\Department.cs",
+              "RelativeToolTip": "EF Core\\Entities\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:31:15.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "EF Core\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Entities\\Student.cs",
+              "RelativeToolTip": "EF Core\\Entities\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:29:33.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Program.cs",
+              "RelativeDocumentMoniker": "EF Core\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\EF Core\\EF Core\\EF Core\\Program.cs",
+              "RelativeToolTip": "EF Core\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:24:24.706Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
